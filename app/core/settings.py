@@ -1,0 +1,13 @@
+EMA_PERIOD = 9
+
+HISTORY_CANDLES = 250
+
+WATCHLIST_FILE = "data/watchlist.csv"
+
+DATABASE = "scanner.db"
+
+STREAM_MODE = "ltpc"
+
+LOG_LEVEL = "INFO"
+
+TELEGRAM_ENABLED = True
