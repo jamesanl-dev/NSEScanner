@@ -1,6 +1,7 @@
 from app.bootstrap.startup import Startup
 from app.scanner.realtime_scanner import RealtimeScanner
 from app.core.logger import logger
+from app.market.scheduler import MarketScheduler
 
 
 def main():
@@ -9,15 +10,19 @@ def main():
     logger.info("NSE SENTINEL STARTING...")
     logger.info("=" * 60)
 
-    # Warm up all symbols
-    startup = Startup()
-    history = startup.initialize()
+    scheduler = MarketScheduler()
 
-    # Create scanner
-    scanner = RealtimeScanner(history)
+    while True:
 
-    # Start streaming
-    scanner.start()
+        scheduler.wait_for_market()
+
+        startup = Startup()
+        history = startup.initialize()
+
+        scanner = RealtimeScanner(history)
+        scanner.start()
+
+        scheduler.market_open_loop()
 
 
 if __name__ == "__main__":

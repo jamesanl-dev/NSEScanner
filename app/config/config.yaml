@@ -1,0 +1,30 @@
+app:
+  name: NSE Sentinel
+  version: 2.0
+
+market:
+  open: "09:15"
+  close: "15:30"
+
+scanner:
+  reconnect_delay: 5
+  watchdog_timeout: 120
+  watchdog_interval: 30
+
+strategy:
+  ema_fast: 9
+  ema_slow: 20
+  ema_long: 200
+
+telegram:
+  enabled: true
+
+database:
+  path: data/scanner.db
+
+logging:
+  level: INFO
+
+history:
+  interval: 1m
+  days: 200

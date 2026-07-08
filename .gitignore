@@ -1,57 +1,63 @@
+# -------------------------
 # Virtual Environment
+# -------------------------
 venv/
 .venv/
 
+# -------------------------
 # Environment Variables
+# -------------------------
 .env
 
+# -------------------------
 # Python
+# -------------------------
 __pycache__/
-*.pyc
 *.py[cod]
 *.pyo
 *.pyd
+*.egg-info/
 
+# -------------------------
 # IDE
+# -------------------------
 .vscode/
 .idea/
 
-# Python
-*.egg-info/
-
+# -------------------------
 # Logs
+# -------------------------
 logs/
 *.log
 
+# -------------------------
 # Database
-*.db
-*.sqlite
-
-# SQLite
+# -------------------------
 *.db
 *.sqlite
 *.sqlite3
 
-# VS Code
-.vscode/
-
-# Build
-dist/
+# -------------------------
+# Build Artifacts
+# -------------------------
 build/
+dist/
 
-# OS files
-Thumbs.db
-.DS_Store
-
-# Pytest
+# -------------------------
+# Testing
+# -------------------------
 .pytest_cache/
-
-# Mypy
-.mypy_cache/
-
-# Coverage
 .coverage
 htmlcov/
+.mypy_cache/
 
+# -------------------------
 # Jupyter
+# -------------------------
 .ipynb_checkpoints/
+
+# -------------------------
+# OS Files
+# -------------------------
+Thumbs.db
+.DS_Store
